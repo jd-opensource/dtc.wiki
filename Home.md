@@ -31,10 +31,10 @@ The DTC system consists of the following components:
 ## How to Build
 DTC provides docker images for quick start:
 * Start server docker:<br/>
-`shell
+```shell
 docker pull dtc8/server:latest
 docker run -i -t --name dtc-server -p 127.0.0.1:20015:20015 dtc8/server:latest
-`
+```
 
 Visit [Building](docs/building.md) for more compile information.<br/>
 Visit [QuickStart](docs/quickstart.md) to try demo.
