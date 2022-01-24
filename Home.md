@@ -36,7 +36,7 @@ docker pull dtc8/server:latest
 docker run -i -t --name dtc-server -p 127.0.0.1:20015:20015 dtc8/server:latest
 ```
 
-For more compile information, see [Building](docs/building.md) <br/>
+For more compile information, see [Building](docs/building.md).<br/>
 Trying a demo, visit [QuickStart](docs/quickstart.md).
 
 ## License
