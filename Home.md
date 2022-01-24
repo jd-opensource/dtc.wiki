@@ -4,9 +4,9 @@ DTC is a high performance Distributed Table Cache system designed by JD.com that
 ![](https://camo.githubusercontent.com/092919a7a754910c42e4c5942bb52d27afe309f39ab5115f9750d1c9e010f04b/687474703a2f2f73746f726167652e333630627579696d672e636f6d2f62712d696e7374616c6c2f72656c656173652f6172636869746563747572652e706e67)
 
 The DTC system consists of the following components:
-* Agent - Provides key consistent hash routing in order to reduce connections and improve performance.
-* Dtcd - Provides hot data caching service.
-* Connector - Provides connection and communication between cache and persistent storage database such as MYSQL.
+* **Agent** - Provides key consistent hash routing in order to reduce connections and improve performance.
+* **Dtcd** - Provides hot data caching service.
+* **Connector** - Provides connection and communication between cache and persistent storage database such as MYSQL.
 
 ## Feature
 * Database Protection
