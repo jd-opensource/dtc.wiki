@@ -13,12 +13,12 @@ The DTC system consists of the following components:
   - provide long-term data caching, and prevent cache penetration.
   - data source thread available, protect the database with a limited number of connections.
   - Estimated timeout policy to reduce invalid database requests.
-* Data consistent.
+* Data consistency.
   - write-through policy, ensure cache and database data consistent.
   - barrier policy to prevent update requests lost while concurrcy.
 * Performance.
   - integrated memroy allocation policy to avoid frequent system calls.
   - I/O multiplexing to handle concurrcy requests.
   - multiple data structure models to improve memory performance.
-* Scalable.
+* Scalability.
 
