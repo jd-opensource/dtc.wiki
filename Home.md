@@ -28,3 +28,13 @@ The DTC system consists of the following components:
 ## Performance
 * DTC can process 90,000 QPS of query requests at single-core cpu & single dtc instance.
 * DTC can provide above 3,000,000 QPS query capability with above 99.9% hit rate and less than 200 μs response time in actual distributed scenarios.
+## How to Build
+DTC provides docker images for quick start:
+* Start server docker:<br/>
+`shell
+docker pull dtc8/server:latest
+docker run -i -t --name dtc-server -p 127.0.0.1:20015:20015 dtc8/server:latest
+`
+
+Visit [Building](docs/building.md) for more compile information.<br/>
+Visit [QuickStart](docs/quickstart.md) to try demo.
