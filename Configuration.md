@@ -1,4 +1,4 @@
-# AGENT
+# Agent
 ```
 <? xml version="1.0" encoding="utf-8" ?>
 <ALL>
@@ -18,7 +18,7 @@
 </ALL>
 ```
 # DTC
-## SINGLE DB & SINGLE TABLE
+## Single DB & Single TABLE
 For One Db Server with 1 databases, and 1 table in this database.
 ```
   table: &table opensource
@@ -28,7 +28,7 @@ For One Db Server with 1 databases, and 1 table in this database.
     real:
       - {addr: '11.50.77.97:3306', user: root, pwd: root, db: test}
 ```
-## SINGLE DB & SHARDING TABLE
+## Single DB & Sharding TABLE
 For One Db Server with 1 databases, 4 tables in this database.
 ```
   hot:
@@ -40,7 +40,7 @@ For One Db Server with 1 databases, 4 tables in this database.
       key: *key
       table: {prefix: [*table, _], start: 0, last: 4}
 ```
-## SHARDING DB & SHARDING TABLE
+## Sharding DB & Sharding TABLE
 For One Db Server with 2 databases, 4 tables per database.
 ```
   hot:
